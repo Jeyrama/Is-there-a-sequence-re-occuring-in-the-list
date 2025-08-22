@@ -18,3 +18,6 @@ Examples:
 
 Note: Lists with up to 107 items will be tested, so make sure your code is efficient!
 */
+
+
+// Solution
