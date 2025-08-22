@@ -29,3 +29,5 @@ function isReoccuring(items)
   
   return uniqArray.length !== removeRepeat.length
 }
+
+// or
