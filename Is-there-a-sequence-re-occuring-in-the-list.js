@@ -21,3 +21,11 @@ Note: Lists with up to 107 items will be tested, so make sure your code is effic
 
 
 // Solution
+
+function isReoccuring(items)
+{
+  const uniqArray = [...new Set(items)]
+  const removeRepeat = items.filter((item, index, arr) => item != arr[index-1])
+  
+  return uniqArray.length !== removeRepeat.length
+}
