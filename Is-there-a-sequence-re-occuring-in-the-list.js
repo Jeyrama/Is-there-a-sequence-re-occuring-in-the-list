@@ -31,3 +31,15 @@ function isReoccuring(items)
 }
 
 // or
+
+function isReoccuring(items) {
+  let last = {};
+
+  for (let i = 0; i < items.length; i++)
+    if (!last.hasOwnProperty(items[i]) || last[items[i]] === i - 1)
+      last[items[i]] = i;
+    else
+      return true;
+      
+  return false;
+}
